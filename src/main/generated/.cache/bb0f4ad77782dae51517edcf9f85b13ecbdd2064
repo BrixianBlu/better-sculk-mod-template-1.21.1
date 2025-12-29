@@ -1,0 +1,6 @@
+// 1.21.1	2025-12-28T12:16:25.8042577	Better Sculk Mod/
+656a5d1bfb699a1b319ee4d13248b7b99524db29 data\better-sculk-mod\trim_material\echo_shard.json
+f9b274dd1890fc226df2971b89baccd82b36e953 data\better-sculk-mod\worldgen\configured_feature\glowshroom_patch.json
+d54e97bc7140a933b78c37ed4e9521f2d052b3c7 data\better-sculk-mod\worldgen\placed_feature\glowshroom_placed.json
+55bd541151abbd8ba37d1d971525f01fc3cd6d2c data\better-sculk-mod\worldgen\configured_feature\glowshroom_giant.json
+e8f47af1c33733e310571a51aa2616e04ab32011 data\better-sculk-mod\worldgen\placed_feature\glowshroom_patch_placed.json

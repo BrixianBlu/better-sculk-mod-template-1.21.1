@@ -1,0 +1,10 @@
+{
+  "values": [
+    "minecraft:sculk",
+    "minecraft:sculk_catalyst",
+    "minecraft:deepslate",
+    "better-sculk-mod:sculk_jaw",
+    "better-sculk-mod:glowshroom_block",
+    "better-sculk-mod:glowshroom_stem"
+  ]
+}

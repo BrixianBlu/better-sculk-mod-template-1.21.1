@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "better-sculk-mod",
+	"version": "${version}",
+	"name": "Better Sculk Mod",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/better-sculk-mod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.brixian.bettersculkmod.BetterSculkMod"
+		],
+		"fabric-datagen": [
+			"net.brixian.bettersculkmod.BetterSculkModDataGenerator"
+		],
+		"client": [
+			"net.brixian.bettersculkmod.BetterSculkModClient"
+		]
+	},
+	"mixins": [
+		"better-sculk-mod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
